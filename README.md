@@ -5,8 +5,11 @@ To analyse the stability of the system having open loop transfer function, G(S)=
 Computer with MATLAB software
 
 ## Theory:
+<img width="1786" height="3049" alt="image" src="https://github.com/user-attachments/assets/0f13161e-b061-4b5f-bcaa-a8dd90107ded" />
 
+<img width="1600" height="1137" alt="image" src="https://github.com/user-attachments/assets/0147029c-b640-4729-8196-ee03c37a2a07" />
 
+<img width="2112" height="2841" alt="image" src="https://github.com/user-attachments/assets/e3e94b04-576a-4988-bd45-9374b390dd94" />
 
 ## Procedure:
 	Open MATLAB software
